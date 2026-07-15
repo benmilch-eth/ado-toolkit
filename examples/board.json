@@ -1,0 +1,11 @@
+{
+  "Platform Revamp": {
+    "root_id": 1001,
+    "count": 3,
+    "items": [
+      {"id": 1001, "type": "Epic", "title": "Platform Revamp", "state": "Active", "assigned_to": "Doe, Jane", "sprint": "", "parent": null, "priority": 1, "due_date": null},
+      {"id": 1042, "type": "Feature", "title": "New ingestion pipeline", "state": "Active", "assigned_to": "Roe, Richard", "sprint": "Sprint 13", "parent": 1001, "priority": 2, "due_date": "2026-08-01T00:00:00Z"},
+      {"id": 1077, "type": "Task", "title": "Backfill historical records", "state": "New", "assigned_to": "Doe, Jane", "sprint": "Sprint 13", "parent": 1042, "priority": 2, "due_date": "2026-07-25T00:00:00Z"}
+    ]
+  }
+}

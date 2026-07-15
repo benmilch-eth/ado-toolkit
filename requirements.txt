@@ -1,0 +1,3 @@
+# Core toolkit uses the standard library only.
+# python-dotenv is optional — just for loading a local .env in the CLI.
+python-dotenv>=1.0
